@@ -34,4 +34,4 @@
 | **Incorrectly formatted dates** | 0% error rate |
 
 ---
-*Prepared by DecodeLabs Data Analytics Internship, Batch 2026*
+*Prepared by Blessing Ogbuzuo | DecodeLabs Data Analytics Internship, Batch 2026*
